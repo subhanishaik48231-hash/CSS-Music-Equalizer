@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Advanced CSS Music Player</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="script" href="script.js" />
+  </head>
+
+  <body>
+    <div class="player">
+      <input type="checkbox" id="toggle" />
+
+      <div class="top">
+        <span>🎵 Now Playing</span>
+        <span>⏱ 03:45</span>
+      </div>
+
+      <div class="album"></div>
+
+      <!-- INFO -->
+      <div class="info">
+        <h2>Midnight Vibes</h2>
+        <p>Lo-fi / Chill Beats</p>
+      </div>
+
+      <!-- EQUALIZER -->
+      <div class="equalizer">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+
+      <!-- PROGRESS -->
+      <div class="progress"></div>
+
+      <!-- CONTROLS -->
+      <div class="controls">
+        <label for="toggle">
+          <button onclick="toggleAudio()">⏯ Play / Pause</button>
+        </label>
+      </div>
+    </div>
+  </body>
+</html>
